@@ -1,8 +1,7 @@
 # markdown-extensions
 
 [![npm version](https://img.shields.io/npm/v/@brandonhimpfen/markdown-extensions.svg)](https://www.npmjs.com/package/@brandonhimpfen/markdown-extensions)
-[![license](https://img.shields.io/npm/l/@brandonhimpfen/markdown-extensions.svg)](LICENSE) <br />
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
+[![license](https://img.shields.io/npm/l/@brandonhimpfen/markdown-extensions.svg)](LICENSE) 
 [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
 [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
 [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
